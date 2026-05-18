@@ -1,0 +1,8 @@
+{
+  "name": "Arrow Maze Puzzle",
+  "description": "Unlock Arrows puzzle game using HTML5 Canvas and React.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
